@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Financial Report Push</title>
+<style>
+  :root {
+    --bg: #f6f6f3;
+    --card: #ffffff;
+    --line: #e4e4df;
+    --text: #1b1b19;
+    --muted: #6d6d66;
+    --accent: #2563a8;
+    --accent-soft: #eaf1f9;
+    --warn: #b06a12;
+    --radius: 12px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 14px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+  }
+  header { padding: 26px 24px 14px; max-width: 1220px; margin: 0 auto; }
+  h1 { margin: 0 0 4px; font-size: 20px; font-weight: 600; }
+  header p { margin: 0; color: var(--muted); font-size: 13px; }
+  .layout {
+    display: grid;
+    grid-template-columns: 172px minmax(0, 1fr) 292px;
+    gap: 16px;
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 0 24px 48px;
+    align-items: start;
+  }
+  .panel {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 14px;
+  }
+  .panel h2 {
+    margin: 0 0 10px; font-size: 12px; font-weight: 600;
+    letter-spacing: .4px; color: var(--muted);
+  }
+  .search {
+    width: 100%; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px;
+    font: inherit; font-size: 13px; background: #fbfbfa; margin-bottom: 10px;
+  }
+  .search:focus { outline: 2px solid var(--accent-soft); border-color: var(--accent); }
+  .chip {
+    display: flex; justify-content: space-between; gap: 6px;
+    width: 100%; padding: 6px 9px; margin-bottom: 3px;
+    border: 1px solid transparent; border-radius: 8px;
+    background: transparent; font: inherit; font-size: 13px;
+    color: var(--text); cursor: pointer; text-align: left;
+  }
+  .chip:hover { background: #f3f3f0; }
+  .chip.on { background: var(--accent-soft); border-color: #c7dbf0; color: var(--accent); }
+  .chip em { color: var(--muted); font-style: normal; font-size: 12px; }
+  .mini {
+    width: 100%; padding: 6px; margin-top: 8px; border-radius: 8px;
+    border: 1px solid var(--line); background: #fff; font: inherit;
+    font-size: 12px; color: var(--text); cursor: pointer;
+  }
+  .mini:hover { background: #f3f3f0; }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(212px, 1fr)); gap: 9px; }
+  .stock {
+    position: relative; text-align: left; background: var(--card);
+    border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 11px 12px 13px; font: inherit; cursor: pointer;
+    transition: border-color .12s ease, background .12s ease;
+  }
+  .stock:hover { border-color: #cfcfc8; }
+  .stock.on { border-color: var(--accent); background: #fbfdff; }
+  .stock .top { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; }
+  .stock .name { font-weight: 600; font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .stock .ticker { color: var(--muted); font-size: 11px; letter-spacing: .3px; flex: none; }
+  .stock .row2 { display: flex; justify-content: space-between; align-items: baseline; margin-top: 5px; }
+  .stock .date { color: var(--muted); font-size: 12px; }
+  .stock .dd { color: var(--accent); font-size: 12px; font-weight: 600; white-space: nowrap; }
+  .stock .pending { color: var(--warn); font-size: 12px; }
+  .stock .eps { margin-top: 4px; color: var(--muted); font-size: 12px; }
+  .stock .eps b { color: var(--text); font-weight: 600; }
+  .stock .check {
+    position: absolute; right: 10px; bottom: 10px;
+    width: 15px; height: 15px; border-radius: 4px;
+    border: 1.5px solid #cfcfc8; background: #fff;
+  }
+  .stock.on .check { background: var(--accent); border-color: var(--accent); }
+  .stock.on .check::after {
+    content: ""; position: absolute; left: 3.5px; top: 1px;
+    width: 5px; height: 8px; border: solid #fff; border-width: 0 1.7px 1.7px 0;
+    transform: rotate(45deg);
+  }
+
+  .count { font-size: 25px; font-weight: 600; line-height: 1.2; }
+  .count small { font-size: 13px; font-weight: 400; color: var(--muted); margin-left: 5px; }
+  .row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 0; border-top: 1px solid var(--line); }
+  .row:first-of-type { border-top: none; }
+  .switch { position: relative; width: 40px; height: 22px; flex: none; }
+  .switch input { position: absolute; opacity: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+  .switch span { position: absolute; inset: 0; background: #d9d9d3; border-radius: 11px; transition: background .15s; }
+  .switch span::after {
+    content: ""; position: absolute; left: 3px; top: 3px; width: 16px; height: 16px;
+    background: #fff; border-radius: 50%; transition: transform .15s;
+  }
+  .switch input:checked + span { background: var(--accent); }
+  .switch input:checked + span::after { transform: translateX(18px); }
+  .url {
+    width: 100%; padding: 8px 10px; font-size: 12px;
+    font-family: ui-monospace, Consolas, monospace;
+    border: 1px solid var(--line); border-radius: 8px; background: #fbfbfa;
+    color: var(--muted); word-break: break-all; resize: none; margin-bottom: 8px;
+  }
+  button.action {
+    width: 100%; padding: 9px; border-radius: 8px; border: 1px solid var(--accent);
+    background: var(--accent); color: #fff; font: inherit; font-size: 13px; cursor: pointer;
+  }
+  button.action:hover { background: #1f548f; }
+  button.ghost {
+    width: 100%; padding: 9px; border-radius: 8px; border: 1px solid var(--line);
+    background: #fff; color: var(--text); font: inherit; font-size: 13px;
+    cursor: pointer; margin-top: 6px;
+  }
+  button.ghost:hover { background: #f3f3f0; }
+  .hint { color: var(--muted); font-size: 12px; line-height: 1.7; margin: 10px 0 0; }
+  .hint b { color: var(--text); font-weight: 600; }
+  .warn { color: var(--warn); font-size: 12px; margin: 6px 0 0; }
+  .empty { color: var(--muted); font-size: 13px; padding: 22px; text-align: center; border: 1px dashed var(--line); border-radius: var(--radius); }
+  @media (max-width: 980px) {
+    .layout { grid-template-columns: 1fr; }
+    .grid { grid-template-columns: repeat(auto-fill, minmax(158px, 1fr)); }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Financial Report Push</h1>
+  <p id="subtitle">美股财报日历，正在加载股票池…</p>
+</header>
+
+<div class="layout">
+
+  <aside class="panel">
+    <h2>分类</h2>
+    <input class="search" id="search" type="search" placeholder="搜索代码或公司名">
+    <div id="sectors"></div>
+    <button class="mini" id="select-sector">全选当前分类</button>
+    <button class="mini" id="clear">清空已选</button>
+  </aside>
+
+  <main>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden>
+      还没有数据。先在仓库目录跑一次抓取：<br>
+      <code>.venv\Scripts\python -m scraper.afterns --all --limit 0 --proxy http://127.0.0.1:7890</code>
+    </div>
+  </main>
+
+  <aside class="panel">
+    <h2>订阅</h2>
+    <div class="count"><span id="count">0</span><small>只已选</small></div>
+    <p class="warn" id="pending" hidden></p>
+
+    <div class="row">
+      <label for="alarm">财报提醒</label>
+      <span class="switch">
+        <input type="checkbox" id="alarm" checked>
+        <span></span>
+      </span>
+    </div>
+    <div class="row" style="display:block">
+      <textarea class="url" id="url" rows="3" readonly></textarea>
+      <button class="action" id="copy">复制订阅链接</button>
+      <button class="ghost" id="open">打开日历文件预览</button>
+    </div>
+
+    <p class="hint">
+      <b>iPhone 添加方式</b><br>
+      设置 → 日历 → 账户 → 添加账户 → 其他 → 添加已订阅的日历，粘贴上面的链接。
+    </p>
+  </aside>
+
+</div>
+
+<script type="module">
+const state = { rows: [], selected: new Set(), alarm: true, sector: '全部', query: '' };
+const STORAGE_KEY = 'caibao.watchlist';
+const el = (id) => document.getElementById(id);
+const ALL = '全部';
+
+function today() { const d = new Date(); d.setHours(0, 0, 0, 0); return d; }
+function daysUntil(isoDate) { return Math.round((new Date(isoDate + 'T00:00:00') - today()) / 86400000); }
+function dayLabel(days) {
+  if (days === 0) return '今天';
+  if (days === 1) return '明天';
+  if (days < 0) return `已过 ${-days} 天`;
+  return `还有 ${days} 天`;
+}
+
+function buildUrl() {
+  const list = [...state.selected];
+  const params = new URLSearchParams();
+  if (list.length) params.set('t', list.join(','));
+  params.set('alarm', state.alarm ? '1' : '0');
+  return `${location.origin}/c.ics?${params.toString()}`;
+}
+
+function visibleRows() {
+  const raw = state.query.trim();
+  const query = raw.toUpperCase();
+  return state.rows.filter((row) => {
+    if (state.sector !== ALL && row.sector !== state.sector) return false;
+    if (!query) return true;
+    return (
+      row.ticker.includes(query) ||
+      (row.nameEn || '').toUpperCase().includes(query) ||
+      (row.nameZh || '').includes(raw)
+    );
+  });
+}
+
+function render() {
+  const sectors = [ALL, ...new Set(state.rows.map((r) => r.sector).filter(Boolean))];
+  el('sectors').innerHTML = sectors.map((name) => {
+    const total = name === ALL ? state.rows.length : state.rows.filter((r) => r.sector === name).length;
+    const on = state.sector === name ? 'on' : '';
+    return `<button class="chip ${on}" data-sector="${name}"><span>${name}</span><em>${total}</em></button>`;
+  }).join('');
+
+  el('grid').innerHTML = visibleRows().map((row) => {
+    const on = state.selected.has(row.ticker) ? 'on' : '';
+    const label = row.nameZh || row.nameEn || row.ticker;
+    if (!row.reportDate) {
+      return `<button class="stock ${on}" data-ticker="${row.ticker}">
+        <div class="top"><span class="name">${label}</span><span class="ticker">${row.ticker}</span></div>
+        <div class="row2"><span class="pending">日期待获取</span></div>
+        <div class="eps">${row.sector || ''}</div>
+        <span class="check"></span>
+      </button>`;
+    }
+    const eps = row.epsEstimate == null ? '—' : `${row.epsEstimate.toFixed(2)} 美元`;
+    const session = row.session === 'pre-market' ? '盘前' : row.session === 'post-market' ? '盘后' : '待定';
+    return `<button class="stock ${on}" data-ticker="${row.ticker}">
+      <div class="top"><span class="name">${label}</span><span class="ticker">${row.ticker}</span></div>
+      <div class="row2"><span class="date">${row.reportDate.slice(5)} ${session}</span><span class="dd">${dayLabel(daysUntil(row.reportDate))}</span></div>
+      <div class="eps">预期 EPS <b>${eps}</b></div>
+      <span class="check"></span>
+    </button>`;
+  }).join('');
+
+  const hasData = state.rows.length > 0;
+  el('empty').hidden = hasData;
+  el('grid').hidden = !hasData;
+
+  const missing = [...state.selected].filter((ticker) => {
+    const row = state.rows.find((r) => r.ticker === ticker);
+    return !row || !row.reportDate;
+  });
+  el('count').textContent = String(state.selected.size);
+  el('pending').hidden = missing.length === 0;
+  if (missing.length) el('pending').textContent = `其中 ${missing.length} 只还没抓到日期，不会进日历`;
+  el('url').value = buildUrl();
+
+  const withDate = state.rows.filter((r) => r.reportDate).length;
+  el('subtitle').textContent = hasData
+    ? `股票池 ${state.rows.length} 只，已获取 ${withDate} 只的财报日期 · 勾选后生成订阅链接`
+    : '正在加载股票池…';
+}
+
+function save() {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify({ selected: [...state.selected], alarm: state.alarm }));
+}
+function load() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+    if (Array.isArray(saved.selected)) state.selected = new Set(saved.selected);
+    if (typeof saved.alarm === 'boolean') state.alarm = saved.alarm;
+  } catch { /* 本地状态损坏时忽略 */ }
+}
+
+el('search').addEventListener('input', (e) => { state.query = e.target.value; render(); });
+el('sectors').addEventListener('click', (e) => {
+  const button = e.target.closest('[data-sector]');
+  if (!button) return;
+  state.sector = button.dataset.sector;
+  render();
+});
+el('grid').addEventListener('click', (e) => {
+  const card = e.target.closest('[data-ticker]');
+  if (!card) return;
+  const ticker = card.dataset.ticker;
+  state.selected.has(ticker) ? state.selected.delete(ticker) : state.selected.add(ticker);
+  save(); render();
+});
+el('select-sector').addEventListener('click', () => {
+  for (const row of visibleRows()) state.selected.add(row.ticker);
+  save(); render();
+});
+el('clear').addEventListener('click', () => { state.selected.clear(); save(); render(); });
+el('alarm').addEventListener('change', (e) => { state.alarm = e.target.checked; save(); render(); });
+el('copy').addEventListener('click', async () => {
+  const button = el('copy');
+  try {
+    await navigator.clipboard.writeText(buildUrl());
+    button.textContent = '已复制';
+  } catch {
+    el('url').select();
+    button.textContent = '请手动复制';
+  }
+  setTimeout(() => { button.textContent = '复制订阅链接'; }, 1600);
+});
+el('open').addEventListener('click', () => { window.location.href = buildUrl(); });
+
+async function boot() {
+  load();
+  el('alarm').checked = state.alarm;
+
+  let payload = { universe: [], events: [] };
+  try {
+    const response = await fetch('/api/state');
+    payload = await response.json();
+  } catch { /* 离线时展示空状态 */ }
+
+  const byTicker = new Map((payload.events || []).map((e) => [String(e.ticker).toUpperCase(), e]));
+  const universe = payload.universe || [];
+
+  state.rows = universe.length
+    ? universe.map((item) => {
+        const ticker = String(item.ticker).toUpperCase();
+        const event = byTicker.get(ticker) || {};
+        return {
+          ticker,
+          nameEn: item.nameEn ?? event.nameEn ?? null,
+          nameZh: event.nameZh ?? null,
+          sector: item.sector ?? event.sector ?? '其他',
+          reportDate: event.reportDate ?? null,
+          session: event.session ?? null,
+          epsEstimate: event.epsEstimate ?? null,
+        };
+      })
+    : (payload.events || []).map((e) => ({
+        ticker: String(e.ticker).toUpperCase(),
+        nameEn: e.nameEn ?? null,
+        nameZh: e.nameZh ?? null,
+        sector: e.sector ?? '其他',
+        reportDate: e.reportDate ?? null,
+        session: e.session ?? null,
+        epsEstimate: e.epsEstimate ?? null,
+      }));
+
+  const known = new Set(state.rows.map((r) => r.ticker));
+  state.selected = new Set([...state.selected].filter((t) => known.has(t)));
+  render();
+}
+
+boot();
+</script>
+</body>
+</html>

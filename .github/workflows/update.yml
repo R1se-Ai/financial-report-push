@@ -1,0 +1,78 @@
+name: Financial Report Push 每日更新
+
+# 每天 UTC 0 点（北京 08:00）：
+# 抓取 → 跑测试 → 提交数据 → 部署到 Cloudflare Pages
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-calendar
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 安装依赖
+        run: |
+          python -m pip install --upgrade pip
+          # 抓取走标准库 urllib 就够：Nasdaq 接口没有 bot 墙，
+          # 不必为了浏览器指纹去装 scrapling 那一串重依赖
+          python -m pip install pytest pyyaml
+
+      - name: 跑测试（红了就不往下走）
+        run: |
+          npm test
+          python -m pytest scraper/tests -q
+
+      - name: 抓取财报数据
+        env:
+          # 可选：如果 Actions 出口被站点限流，在仓库 Secrets 里配 AFTERNS_PROXY
+          AFTERNS_PROXY: ${{ secrets.AFTERNS_PROXY }}
+        run: |
+          # Nasdaq 一次请求返回当天全部公司，60 天窗口只要 60 个请求（约 2 分钟）。
+          # 它只给已确认日期，更远的估算值沿用历史快照，进入窗口后会被自动校正。
+          # 换成它是因为 AFTERNS 把 GitHub 机房 IP 判成爬虫，几乎每次 429。
+          ARGS="--days 60 --delay 0.5 --timeout 20"
+          if [ -n "$AFTERNS_PROXY" ]; then
+            ARGS="$ARGS --proxy $AFTERNS_PROXY"
+          fi
+          python -m scraper.nasdaq $ARGS
+
+      - name: 生成部署快照
+        run: npm run build:snapshot
+
+      - name: 提交数据变化
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data functions/_snapshot.generated.mjs
+          if git diff --staged --quiet; then
+            echo "数据没有变化，跳过提交"
+          else
+            git commit -m "chore: 自动更新财报数据 $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+      - name: 部署到 Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx --yes wrangler pages deploy site --project-name financial-report-push --branch main

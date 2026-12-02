@@ -1,0 +1,10 @@
+#:schema node_modules/wrangler/config-schema.json
+name = "financial-report-push"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "site"
+
+# 说明：
+# - 静态文件在 site/，由 Pages 直接托管
+# - functions/ 目录被自动识别为 Pages Functions，无需额外配置
+# - 数据快照通过构建脚本内联进 functions/_snapshot.generated.mjs
+#   （Functions 没有文件系统，不能运行时读 JSON 文件）

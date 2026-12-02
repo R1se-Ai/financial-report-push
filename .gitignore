@@ -1,0 +1,46 @@
+# 依赖
+node_modules/
+.pnpm-store/
+
+# 构建产物
+dist/
+build/
+out/
+coverage/
+*.tsbuildinfo
+
+# 测试与缓存
+.nyc_output/
+.cache/
+*.log
+
+# Python（后续若引入脚本/数据管线）
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# 环境变量与密钥
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# 本地工作数据（AI 助手的工作记录，不入版本控制）
+.workbuddy/
+
+# 抓取缓存（原始 HTML，可随时重建）
+.cache/
+
+# Cloudflare 本地状态与打包产物
+.wrangler/

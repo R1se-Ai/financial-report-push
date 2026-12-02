@@ -1,0 +1,84 @@
+{
+  "data": {
+    "asOf": "Wed, Dec 2, 2026",
+    "headers": {
+      "time": "Time",
+      "symbol": "Symbol",
+      "name": "Company Name",
+      "marketCap": "Market Cap",
+      "fiscalQuarterEnding": "Fiscal Quarter Ending",
+      "epsForecast": "Consensus EPS* Forecast",
+      "noOfEsts": "# of Ests",
+      "lastYearRptDt": "Last Year's Report Date",
+      "lastYearEPS": "Last year's EPS*"
+    },
+    "rows": [
+      {
+        "lastYearRptDt": "12/03/2025",
+        "lastYearEPS": "$2.66",
+        "time": "time-after-hours",
+        "symbol": "CRM",
+        "name": "Salesforce, Inc.",
+        "marketCap": "$159,299,879,000",
+        "fiscalQuarterEnding": "Oct/2026",
+        "epsForecast": "$2.41",
+        "noOfEsts": "13"
+      },
+      {
+        "lastYearRptDt": "12/04/2025",
+        "lastYearEPS": "$2.36",
+        "time": "time-pre-market",
+        "symbol": "BMO",
+        "name": "Bank Of Montreal",
+        "marketCap": "$110,520,353,000",
+        "fiscalQuarterEnding": "Oct/2026",
+        "epsForecast": "$2.66",
+        "noOfEsts": "3"
+      },
+      {
+        "lastYearRptDt": "12/02/2025",
+        "lastYearEPS": "$1.39",
+        "time": "time-pre-market",
+        "symbol": "BNS",
+        "name": "Bank of Nova Scotia (The)",
+        "marketCap": "$103,839,236,000",
+        "fiscalQuarterEnding": "Oct/2026",
+        "epsForecast": "$1.54",
+        "noOfEsts": "3"
+      },
+      {
+        "lastYearRptDt": "12/03/2025",
+        "lastYearEPS": "($0.84)",
+        "time": "time-after-hours",
+        "symbol": "SNOW",
+        "name": "Snowflake Inc.",
+        "marketCap": "$102,738,887,000",
+        "fiscalQuarterEnding": "Oct/2026",
+        "epsForecast": "($0.32)",
+        "noOfEsts": "11"
+      },
+      {
+        "lastYearRptDt": "12/03/2025",
+        "lastYearEPS": "$0.68",
+        "time": "time-after-hours",
+        "symbol": "FIVE",
+        "name": "Five Below, Inc.",
+        "marketCap": "$11,894,700,000",
+        "fiscalQuarterEnding": "Oct/2026",
+        "epsForecast": "$1.18",
+        "noOfEsts": "8"
+      },
+      {
+        "lastYearRptDt": "12/11/2025",
+        "lastYearEPS": "($0.10)",
+        "time": "time-after-hours",
+        "symbol": "NTSK",
+        "name": "Netskope, Inc.",
+        "marketCap": "$11,701,953,500",
+        "fiscalQuarterEnding": "Oct/2026",
+        "epsForecast": "($0.21)",
+        "noOfEsts": "3"
+      }
+    ]
+  }
+}
