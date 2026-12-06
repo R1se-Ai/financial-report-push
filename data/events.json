@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T07:02:16Z",
+  "generatedAt": "2026-12-06T06:53:14Z",
   "events": [
     {
       "ticker": "WBD",
@@ -251,7 +251,7 @@
       "epsEstimate": 0.46,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "AZO",
@@ -265,7 +265,7 @@
       "epsEstimate": 36.06,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "GME",
@@ -279,7 +279,7 @@
       "epsEstimate": 0.2,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "LULU",
@@ -293,7 +293,7 @@
       "epsEstimate": 0.98,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "SNPS",
@@ -307,7 +307,7 @@
       "epsEstimate": 3.09,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "ADBE",
@@ -321,7 +321,7 @@
       "epsEstimate": 5.11,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "AVGO",
@@ -335,7 +335,7 @@
       "epsEstimate": 3.45,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "CPB",
@@ -349,7 +349,7 @@
       "epsEstimate": 0.44,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "CIEN",
@@ -363,7 +363,7 @@
       "epsEstimate": 1.77,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "COST",
@@ -377,7 +377,7 @@
       "epsEstimate": 4.88,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "PL",
@@ -391,7 +391,7 @@
       "epsEstimate": null,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "ORCL",
@@ -405,7 +405,7 @@
       "epsEstimate": 1.56,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "ACN",
@@ -419,7 +419,7 @@
       "epsEstimate": 3.9,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "CTAS",
@@ -433,7 +433,7 @@
       "epsEstimate": 1.36,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "GIS",
@@ -447,7 +447,7 @@
       "epsEstimate": 0.96,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "MU",
@@ -461,7 +461,7 @@
       "epsEstimate": 37.95,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "NKE",
@@ -475,7 +475,7 @@
       "epsEstimate": 0.34,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "CCL",
@@ -489,7 +489,7 @@
       "epsEstimate": 0.22,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "APLD",
@@ -503,7 +503,7 @@
       "epsEstimate": null,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "BMNR",
@@ -517,7 +517,7 @@
       "epsEstimate": null,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "BNY",
@@ -531,7 +531,7 @@
       "epsEstimate": 2.37,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "C",
@@ -545,7 +545,7 @@
       "epsEstimate": 2.39,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "WFC",
@@ -559,7 +559,7 @@
       "epsEstimate": 1.88,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "JPM",
@@ -573,7 +573,7 @@
       "epsEstimate": 5.94,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "BAC",
@@ -587,7 +587,7 @@
       "epsEstimate": 1.13,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "PNC",
@@ -601,7 +601,7 @@
       "epsEstimate": 5.09,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "USB",
@@ -615,7 +615,7 @@
       "epsEstimate": 1.43,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "MMM",
@@ -629,7 +629,7 @@
       "epsEstimate": 2.05,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "NFLX",
@@ -643,7 +643,7 @@
       "epsEstimate": 0.67,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "SPCX",
@@ -657,7 +657,7 @@
       "epsEstimate": 0.31,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "JNJ",
@@ -671,7 +671,7 @@
       "epsEstimate": 2.91,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "KMI",
@@ -685,7 +685,7 @@
       "epsEstimate": 0.37,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "PLD",
@@ -699,7 +699,7 @@
       "epsEstimate": 1.55,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "SCHW",
@@ -713,7 +713,7 @@
       "epsEstimate": 1.72,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "TEL",
@@ -727,7 +727,7 @@
       "epsEstimate": 3.3,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "TRV",
@@ -741,7 +741,7 @@
       "epsEstimate": 9.73,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "BLK",
@@ -755,7 +755,7 @@
       "epsEstimate": 15.53,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "GS",
@@ -769,7 +769,7 @@
       "epsEstimate": 15.53,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "MS",
@@ -783,7 +783,7 @@
       "epsEstimate": 2.92,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "TSM",
@@ -797,7 +797,7 @@
       "epsEstimate": 5.17,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "SLB",
@@ -811,7 +811,7 @@
       "epsEstimate": 0.73,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "BKR",
@@ -825,7 +825,7 @@
       "epsEstimate": 0.65,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "BA",
@@ -839,7 +839,7 @@
       "epsEstimate": null,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "GM",
@@ -853,7 +853,7 @@
       "epsEstimate": 2.48,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "HCA",
@@ -867,7 +867,7 @@
       "epsEstimate": 8.16,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "LMT",
@@ -895,7 +895,7 @@
       "epsEstimate": 0.59,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "NOC",
@@ -909,7 +909,7 @@
       "epsEstimate": 7.97,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "NXT",
@@ -923,7 +923,7 @@
       "epsEstimate": 0.76,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "PCAR",
@@ -937,7 +937,7 @@
       "epsEstimate": 1.7,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "RCL",
@@ -965,7 +965,7 @@
       "epsEstimate": 1.82,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "SHW",
@@ -993,7 +993,7 @@
       "epsEstimate": 8.97,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "TXN",
@@ -1007,7 +1007,7 @@
       "epsEstimate": 2.61,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "UNH",
@@ -1021,7 +1021,7 @@
       "epsEstimate": 2.28,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "UNP",
@@ -1035,7 +1035,7 @@
       "epsEstimate": 3.31,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "UPS",
@@ -1049,7 +1049,7 @@
       "epsEstimate": 2.77,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "V",
@@ -1077,7 +1077,7 @@
       "epsEstimate": 2.91,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "APH",
@@ -1091,7 +1091,7 @@
       "epsEstimate": 0.82,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "ASML",
@@ -1105,7 +1105,7 @@
       "epsEstimate": 17.08,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "DHR",
@@ -1119,7 +1119,7 @@
       "epsEstimate": 2.49,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "ELV",
@@ -1133,7 +1133,7 @@
       "epsEstimate": 2.1,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "FICO",
@@ -1147,7 +1147,7 @@
       "epsEstimate": 8.42,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "GD",
@@ -1161,7 +1161,7 @@
       "epsEstimate": 4.51,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "GEV",
@@ -1175,7 +1175,7 @@
       "epsEstimate": 6.89,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "GLW",
@@ -1189,7 +1189,7 @@
       "epsEstimate": 0.98,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "IBM",
@@ -1203,7 +1203,7 @@
       "epsEstimate": 4.63,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "LEVI",
@@ -1217,7 +1217,7 @@
       "epsEstimate": 0.38,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "LRCX",
@@ -1231,7 +1231,7 @@
       "epsEstimate": 2.34,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "META",
@@ -1245,7 +1245,7 @@
       "epsEstimate": 8.14,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "MSFT",
@@ -1259,7 +1259,7 @@
       "epsEstimate": 4.86,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "NOW",
@@ -1273,7 +1273,7 @@
       "epsEstimate": 0.62,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "PGR",
@@ -1287,7 +1287,7 @@
       "epsEstimate": 4.05,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "SBUX",
@@ -1301,7 +1301,7 @@
       "epsEstimate": 0.75,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "T",
@@ -1315,7 +1315,7 @@
       "epsEstimate": 0.53,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "TSLA",
@@ -1329,7 +1329,7 @@
       "epsEstimate": 0.24,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "URI",
@@ -1343,7 +1343,7 @@
       "epsEstimate": 13.9,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "VFC",
@@ -1357,7 +1357,7 @@
       "epsEstimate": 0.64,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "VIAV",
@@ -1371,7 +1371,7 @@
       "epsEstimate": 0.46,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "WM",
@@ -1385,7 +1385,7 @@
       "epsEstimate": 2.06,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "AAPL",
@@ -1413,7 +1413,7 @@
       "epsEstimate": 1.64,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "AJG",
@@ -1469,7 +1469,7 @@
       "epsEstimate": 4.95,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "CSX",
@@ -1483,7 +1483,7 @@
       "epsEstimate": 0.53,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "FCX",
@@ -1497,7 +1497,7 @@
       "epsEstimate": 0.91,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "GE",
@@ -1511,7 +1511,7 @@
       "epsEstimate": 2.03,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "HON",
@@ -1539,7 +1539,7 @@
       "epsEstimate": 0.15,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "ISRG",
@@ -1553,7 +1553,7 @@
       "epsEstimate": 2.47,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "KLAC",
@@ -1623,7 +1623,7 @@
       "epsEstimate": 0.17,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "NSC",
@@ -1651,7 +1651,7 @@
       "epsEstimate": 1.81,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "PH",
@@ -1763,7 +1763,7 @@
       "epsEstimate": 19.32,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-05"
+      "fetchedAt": "2026-12-06"
     },
     {
       "ticker": "VZ",
