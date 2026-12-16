@@ -2,7 +2,7 @@
 // 修改数据请改 data/events.json 后执行：npm run build:snapshot
 
 export const snapshot = {
-  "generatedAt": "2026-12-15T19:11:04Z",
+  "generatedAt": "2026-12-16T11:32:21Z",
   "universe": [
     {
       "ticker": "AAPL",
@@ -1979,7 +1979,7 @@ export const snapshot = {
       "epsEstimate": 3.9,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "CTAS",
@@ -1993,7 +1993,7 @@ export const snapshot = {
       "epsEstimate": 1.36,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "GIS",
@@ -2007,7 +2007,7 @@ export const snapshot = {
       "epsEstimate": 0.95,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "MU",
@@ -2021,7 +2021,7 @@ export const snapshot = {
       "epsEstimate": 38.22,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "NKE",
@@ -2035,7 +2035,7 @@ export const snapshot = {
       "epsEstimate": 0.36,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "CCL",
@@ -2049,7 +2049,7 @@ export const snapshot = {
       "epsEstimate": 0.23,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "APLD",
@@ -2063,7 +2063,7 @@ export const snapshot = {
       "epsEstimate": null,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "BMNR",
@@ -2077,7 +2077,7 @@ export const snapshot = {
       "epsEstimate": null,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "BNY",
@@ -2091,7 +2091,7 @@ export const snapshot = {
       "epsEstimate": 2.36,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "C",
@@ -2105,7 +2105,7 @@ export const snapshot = {
       "epsEstimate": 2.39,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "JPM",
@@ -2119,7 +2119,7 @@ export const snapshot = {
       "epsEstimate": 5.91,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "WFC",
@@ -2133,7 +2133,7 @@ export const snapshot = {
       "epsEstimate": 1.85,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "BAC",
@@ -2147,7 +2147,7 @@ export const snapshot = {
       "epsEstimate": 1.12,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "PNC",
@@ -2161,7 +2161,7 @@ export const snapshot = {
       "epsEstimate": 5.09,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "USB",
@@ -2175,7 +2175,7 @@ export const snapshot = {
       "epsEstimate": 1.41,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "MMM",
@@ -2189,7 +2189,7 @@ export const snapshot = {
       "epsEstimate": 2.05,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "SPCX",
@@ -2203,7 +2203,7 @@ export const snapshot = {
       "epsEstimate": 0.3,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "JNJ",
@@ -2217,7 +2217,7 @@ export const snapshot = {
       "epsEstimate": 2.65,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "KMI",
@@ -2231,7 +2231,7 @@ export const snapshot = {
       "epsEstimate": 0.37,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "SCHW",
@@ -2245,7 +2245,7 @@ export const snapshot = {
       "epsEstimate": 1.71,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "TEL",
@@ -2259,7 +2259,7 @@ export const snapshot = {
       "epsEstimate": 3.3,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "BLK",
@@ -2273,7 +2273,7 @@ export const snapshot = {
       "epsEstimate": 15.49,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "GS",
@@ -2287,7 +2287,7 @@ export const snapshot = {
       "epsEstimate": 15.38,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "MS",
@@ -2301,7 +2301,7 @@ export const snapshot = {
       "epsEstimate": 2.91,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "NFLX",
@@ -2315,7 +2315,7 @@ export const snapshot = {
       "epsEstimate": 0.67,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "PLD",
@@ -2329,7 +2329,7 @@ export const snapshot = {
       "epsEstimate": 1.55,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "TRV",
@@ -2343,7 +2343,7 @@ export const snapshot = {
       "epsEstimate": 9.73,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "TSM",
@@ -2357,7 +2357,7 @@ export const snapshot = {
       "epsEstimate": 5.17,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "SLB",
@@ -2371,7 +2371,7 @@ export const snapshot = {
       "epsEstimate": 0.73,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "BKR",
@@ -2385,7 +2385,7 @@ export const snapshot = {
       "epsEstimate": 0.65,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "BA",
@@ -2399,7 +2399,7 @@ export const snapshot = {
       "epsEstimate": null,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "GM",
@@ -2413,7 +2413,7 @@ export const snapshot = {
       "epsEstimate": 2.48,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "HCA",
@@ -2427,7 +2427,7 @@ export const snapshot = {
       "epsEstimate": 8.16,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "NEE",
@@ -2438,10 +2438,10 @@ export const snapshot = {
       "session": "unknown",
       "reportTime": null,
       "fiscalPeriod": null,
-      "epsEstimate": 0.6,
+      "epsEstimate": 0.59,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "NOC",
@@ -2455,7 +2455,7 @@ export const snapshot = {
       "epsEstimate": 7.97,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "NXT",
@@ -2469,7 +2469,7 @@ export const snapshot = {
       "epsEstimate": 0.78,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "PCAR",
@@ -2483,7 +2483,7 @@ export const snapshot = {
       "epsEstimate": 1.7,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "RTX",
@@ -2497,7 +2497,7 @@ export const snapshot = {
       "epsEstimate": 1.82,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "STX",
@@ -2511,7 +2511,7 @@ export const snapshot = {
       "epsEstimate": 8.98,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "TXN",
@@ -2525,7 +2525,7 @@ export const snapshot = {
       "epsEstimate": 2.61,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "UNH",
@@ -2539,7 +2539,7 @@ export const snapshot = {
       "epsEstimate": 2.28,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "UNP",
@@ -2553,7 +2553,7 @@ export const snapshot = {
       "epsEstimate": 3.32,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "UPS",
@@ -2567,7 +2567,7 @@ export const snapshot = {
       "epsEstimate": 2.77,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "ADP",
@@ -2581,7 +2581,7 @@ export const snapshot = {
       "epsEstimate": 2.91,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "APH",
@@ -2595,7 +2595,7 @@ export const snapshot = {
       "epsEstimate": 0.82,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "ASML",
@@ -2609,7 +2609,7 @@ export const snapshot = {
       "epsEstimate": 16.98,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "DHR",
@@ -2623,7 +2623,7 @@ export const snapshot = {
       "epsEstimate": 2.49,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "ELV",
@@ -2637,7 +2637,7 @@ export const snapshot = {
       "epsEstimate": 2.1,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "FICO",
@@ -2651,7 +2651,7 @@ export const snapshot = {
       "epsEstimate": 8.42,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "GD",
@@ -2665,7 +2665,7 @@ export const snapshot = {
       "epsEstimate": 4.52,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "GEV",
@@ -2679,7 +2679,7 @@ export const snapshot = {
       "epsEstimate": 6.93,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "GLW",
@@ -2693,7 +2693,7 @@ export const snapshot = {
       "epsEstimate": 0.98,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "IBM",
@@ -2707,7 +2707,7 @@ export const snapshot = {
       "epsEstimate": 4.63,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "LEVI",
@@ -2721,7 +2721,7 @@ export const snapshot = {
       "epsEstimate": 0.38,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "LRCX",
@@ -2735,7 +2735,7 @@ export const snapshot = {
       "epsEstimate": 2.34,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "META",
@@ -2749,7 +2749,7 @@ export const snapshot = {
       "epsEstimate": 8.12,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "MSFT",
@@ -2763,7 +2763,7 @@ export const snapshot = {
       "epsEstimate": 4.86,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "NOW",
@@ -2777,7 +2777,7 @@ export const snapshot = {
       "epsEstimate": 0.62,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "PGR",
@@ -2791,7 +2791,7 @@ export const snapshot = {
       "epsEstimate": 4.05,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "SBUX",
@@ -2805,7 +2805,7 @@ export const snapshot = {
       "epsEstimate": 0.75,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "T",
@@ -2816,10 +2816,10 @@ export const snapshot = {
       "session": "pre-market",
       "reportTime": null,
       "fiscalPeriod": null,
-      "epsEstimate": 0.53,
+      "epsEstimate": 0.54,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "TSLA",
@@ -2833,7 +2833,7 @@ export const snapshot = {
       "epsEstimate": 0.24,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "URI",
@@ -2847,7 +2847,7 @@ export const snapshot = {
       "epsEstimate": 13.9,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "VFC",
@@ -2861,7 +2861,7 @@ export const snapshot = {
       "epsEstimate": 0.64,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "VIAV",
@@ -2875,7 +2875,7 @@ export const snapshot = {
       "epsEstimate": 0.46,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "WM",
@@ -2889,7 +2889,7 @@ export const snapshot = {
       "epsEstimate": 2.07,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "ABT",
@@ -2903,7 +2903,7 @@ export const snapshot = {
       "epsEstimate": 1.64,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "COF",
@@ -2917,7 +2917,7 @@ export const snapshot = {
       "epsEstimate": 4.95,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "CSX",
@@ -2931,7 +2931,7 @@ export const snapshot = {
       "epsEstimate": 0.53,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "FCX",
@@ -2945,7 +2945,7 @@ export const snapshot = {
       "epsEstimate": 0.89,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "GE",
@@ -2959,7 +2959,7 @@ export const snapshot = {
       "epsEstimate": 2.03,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "INTC",
@@ -2973,7 +2973,7 @@ export const snapshot = {
       "epsEstimate": 0.15,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "ISRG",
@@ -2987,7 +2987,7 @@ export const snapshot = {
       "epsEstimate": 2.47,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "NOK",
@@ -3001,7 +3001,7 @@ export const snapshot = {
       "epsEstimate": 0.17,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "PG",
@@ -3015,7 +3015,7 @@ export const snapshot = {
       "epsEstimate": 1.81,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "SKHY",
@@ -3043,7 +3043,7 @@ export const snapshot = {
       "epsEstimate": 2.71,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "VLO",
@@ -3057,7 +3057,7 @@ export const snapshot = {
       "epsEstimate": 19.32,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "AON",
@@ -3071,7 +3071,7 @@ export const snapshot = {
       "epsEstimate": 4.7,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "APD",
@@ -3085,7 +3085,7 @@ export const snapshot = {
       "epsEstimate": 3.44,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "AXP",
@@ -3099,7 +3099,7 @@ export const snapshot = {
       "epsEstimate": 4.31,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "CL",
@@ -3113,7 +3113,7 @@ export const snapshot = {
       "epsEstimate": 0.98,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "CVX",
@@ -3127,7 +3127,7 @@ export const snapshot = {
       "epsEstimate": 5.8,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "GNTX",
@@ -3141,7 +3141,7 @@ export const snapshot = {
       "epsEstimate": 0.47,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "MOG-A",
@@ -3169,7 +3169,7 @@ export const snapshot = {
       "epsEstimate": 22.67,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "SOFI",
@@ -3183,7 +3183,7 @@ export const snapshot = {
       "epsEstimate": 0.2,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "VZ",
@@ -3197,7 +3197,7 @@ export const snapshot = {
       "epsEstimate": 1.15,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "XOM",
@@ -3211,7 +3211,7 @@ export const snapshot = {
       "epsEstimate": 4.19,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "DIS",
@@ -3225,7 +3225,7 @@ export const snapshot = {
       "epsEstimate": 2.05,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "NXPI",
@@ -3239,7 +3239,7 @@ export const snapshot = {
       "epsEstimate": 4.03,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "PLTR",
@@ -3253,7 +3253,7 @@ export const snapshot = {
       "epsEstimate": 0.41,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "SPG",
@@ -3267,7 +3267,7 @@ export const snapshot = {
       "epsEstimate": 3.6,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "TWST",
@@ -3281,7 +3281,7 @@ export const snapshot = {
       "epsEstimate": null,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "AMD",
@@ -3295,7 +3295,7 @@ export const snapshot = {
       "epsEstimate": 2.59,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "AMGN",
@@ -3309,7 +3309,7 @@ export const snapshot = {
       "epsEstimate": 5.5,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "CB",
@@ -3323,7 +3323,7 @@ export const snapshot = {
       "epsEstimate": 7.26,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "CMG",
@@ -3337,7 +3337,7 @@ export const snapshot = {
       "epsEstimate": 0.25,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "EMR",
@@ -3351,7 +3351,7 @@ export const snapshot = {
       "epsEstimate": 1.61,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "ETN",
@@ -3365,7 +3365,7 @@ export const snapshot = {
       "epsEstimate": 4.17,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "GWW",
@@ -3379,7 +3379,7 @@ export const snapshot = {
       "epsEstimate": 11.42,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "ITW",
@@ -3393,7 +3393,7 @@ export const snapshot = {
       "epsEstimate": 2.99,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "LITE",
@@ -3407,7 +3407,7 @@ export const snapshot = {
       "epsEstimate": 4.86,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "MDLZ",
@@ -3418,10 +3418,10 @@ export const snapshot = {
       "session": "unknown",
       "reportTime": null,
       "fiscalPeriod": null,
-      "epsEstimate": 0.89,
+      "epsEstimate": 0.88,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "MPC",
@@ -3435,7 +3435,7 @@ export const snapshot = {
       "epsEstimate": 22.39,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "MRK",
@@ -3449,7 +3449,7 @@ export const snapshot = {
       "epsEstimate": 1.77,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "PEP",
@@ -3463,7 +3463,7 @@ export const snapshot = {
       "epsEstimate": 2.24,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "PFE",
@@ -3477,7 +3477,7 @@ export const snapshot = {
       "epsEstimate": 0.68,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "PYPL",
@@ -3491,7 +3491,7 @@ export const snapshot = {
       "epsEstimate": 1.43,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "TDG",
@@ -3505,7 +3505,7 @@ export const snapshot = {
       "epsEstimate": 8.88,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "TTWO",
@@ -3519,7 +3519,7 @@ export const snapshot = {
       "epsEstimate": 4.89,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "ABBV",
@@ -3533,7 +3533,7 @@ export const snapshot = {
       "epsEstimate": 3.9,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "ALL",
@@ -3547,7 +3547,7 @@ export const snapshot = {
       "epsEstimate": 9.85,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "ARM",
@@ -3561,7 +3561,7 @@ export const snapshot = {
       "epsEstimate": 0.29,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "BSX",
@@ -3575,7 +3575,7 @@ export const snapshot = {
       "epsEstimate": 0.78,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "CME",
@@ -3589,7 +3589,7 @@ export const snapshot = {
       "epsEstimate": 3.02,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "COHR",
@@ -3603,7 +3603,7 @@ export const snapshot = {
       "epsEstimate": 2.14,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "COR",
@@ -3617,7 +3617,7 @@ export const snapshot = {
       "epsEstimate": 4.56,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "GOOGL",
@@ -3631,7 +3631,7 @@ export const snapshot = {
       "epsEstimate": 3.11,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "JCI",
@@ -3645,7 +3645,7 @@ export const snapshot = {
       "epsEstimate": 1.17,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "LLY",
@@ -3659,7 +3659,7 @@ export const snapshot = {
       "epsEstimate": 11.17,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "MCK",
@@ -3673,7 +3673,7 @@ export const snapshot = {
       "epsEstimate": 10.83,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "MET",
@@ -3687,7 +3687,7 @@ export const snapshot = {
       "epsEstimate": 2.63,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "ORLY",
@@ -3701,7 +3701,7 @@ export const snapshot = {
       "epsEstimate": 0.77,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "PSX",
@@ -3715,7 +3715,7 @@ export const snapshot = {
       "epsEstimate": 11.23,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "QCOM",
@@ -3729,7 +3729,7 @@ export const snapshot = {
       "epsEstimate": 1.33,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "SYM",
@@ -3743,7 +3743,7 @@ export const snapshot = {
       "epsEstimate": 0.08,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "UBER",
@@ -3757,7 +3757,7 @@ export const snapshot = {
       "epsEstimate": 0.94,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "VVV",
@@ -3771,7 +3771,7 @@ export const snapshot = {
       "epsEstimate": 0.34,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "AAPL",
@@ -3785,7 +3785,7 @@ export const snapshot = {
       "epsEstimate": 2.94,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "AFRM",
@@ -3799,7 +3799,7 @@ export const snapshot = {
       "epsEstimate": 0.44,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "AJG",
@@ -3813,7 +3813,7 @@ export const snapshot = {
       "epsEstimate": 2.78,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "AMZN",
@@ -3827,7 +3827,7 @@ export const snapshot = {
       "epsEstimate": 2.47,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "BE",
@@ -3841,7 +3841,7 @@ export const snapshot = {
       "epsEstimate": 0.96,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "BMY",
@@ -3855,7 +3855,7 @@ export const snapshot = {
       "epsEstimate": 1.52,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "BX",
@@ -3869,7 +3869,7 @@ export const snapshot = {
       "epsEstimate": 1.71,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "BYD",
@@ -3883,7 +3883,7 @@ export const snapshot = {
       "epsEstimate": 1.89,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "CAT",
@@ -3897,7 +3897,7 @@ export const snapshot = {
       "epsEstimate": 6.59,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "CI",
@@ -3911,7 +3911,7 @@ export const snapshot = {
       "epsEstimate": 7.13,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "CMCSA",
@@ -3925,7 +3925,7 @@ export const snapshot = {
       "epsEstimate": 0.65,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "CMI",
@@ -3939,7 +3939,7 @@ export const snapshot = {
       "epsEstimate": 7.89,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "COP",
@@ -3953,7 +3953,7 @@ export const snapshot = {
       "epsEstimate": 3.54,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "DLR",
@@ -3967,7 +3967,7 @@ export const snapshot = {
       "epsEstimate": 2.06,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "EL",
@@ -3981,7 +3981,7 @@ export const snapshot = {
       "epsEstimate": 1.21,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "FTNT",
@@ -3995,7 +3995,7 @@ export const snapshot = {
       "epsEstimate": 0.84,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "HON",
@@ -4009,7 +4009,7 @@ export const snapshot = {
       "epsEstimate": 2.47,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "ICE",
@@ -4023,7 +4023,7 @@ export const snapshot = {
       "epsEstimate": 1.93,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "IREN",
@@ -4037,7 +4037,7 @@ export const snapshot = {
       "epsEstimate": null,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "KLAC",
@@ -4051,7 +4051,7 @@ export const snapshot = {
       "epsEstimate": 1.44,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "LIN",
@@ -4065,7 +4065,7 @@ export const snapshot = {
       "epsEstimate": 4.5,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "LMT",
@@ -4079,7 +4079,7 @@ export const snapshot = {
       "epsEstimate": 8.4,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "MA",
@@ -4093,7 +4093,7 @@ export const snapshot = {
       "epsEstimate": 5.09,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "MO",
@@ -4107,7 +4107,7 @@ export const snapshot = {
       "epsEstimate": 1.4,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "MPWR",
@@ -4121,7 +4121,7 @@ export const snapshot = {
       "epsEstimate": 7.37,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "MRSH",
@@ -4135,7 +4135,7 @@ export const snapshot = {
       "epsEstimate": 2.2,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "MSTR",
@@ -4149,7 +4149,7 @@ export const snapshot = {
       "epsEstimate": 21.85,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "NSC",
@@ -4163,7 +4163,7 @@ export const snapshot = {
       "epsEstimate": 3.27,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "PH",
@@ -4177,7 +4177,7 @@ export const snapshot = {
       "epsEstimate": 8.85,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "RCL",
@@ -4191,7 +4191,7 @@ export const snapshot = {
       "epsEstimate": 3.58,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "RL",
@@ -4205,7 +4205,7 @@ export const snapshot = {
       "epsEstimate": 6.54,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "ROK",
@@ -4219,7 +4219,7 @@ export const snapshot = {
       "epsEstimate": 3.03,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "SAP",
@@ -4233,7 +4233,7 @@ export const snapshot = {
       "epsEstimate": 2.03,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "SHW",
@@ -4247,7 +4247,7 @@ export const snapshot = {
       "epsEstimate": 2.33,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "SNDK",
@@ -4261,7 +4261,7 @@ export const snapshot = {
       "epsEstimate": 7.02,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "SYK",
@@ -4275,7 +4275,7 @@ export const snapshot = {
       "epsEstimate": 5.03,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "TMO",
@@ -4289,7 +4289,7 @@ export const snapshot = {
       "epsEstimate": 7.12,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "TT",
@@ -4303,7 +4303,7 @@ export const snapshot = {
       "epsEstimate": 3.5,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "V",
@@ -4317,7 +4317,7 @@ export const snapshot = {
       "epsEstimate": 3.63,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "WDC",
@@ -4331,7 +4331,7 @@ export const snapshot = {
       "epsEstimate": 5.64,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "IMVT",
@@ -4345,7 +4345,7 @@ export const snapshot = {
       "epsEstimate": null,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "PM",
@@ -4359,7 +4359,7 @@ export const snapshot = {
       "epsEstimate": 1.79,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "ACM",
@@ -4373,7 +4373,7 @@ export const snapshot = {
       "epsEstimate": 1.34,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "AMKR",
@@ -4387,7 +4387,7 @@ export const snapshot = {
       "epsEstimate": 0.71,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "APO",
@@ -4401,21 +4401,21 @@ export const snapshot = {
       "epsEstimate": 2.22,
       "epsActual": null,
       "source": "nasdaq",
-      "fetchedAt": "2026-12-15"
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "ALAB",
       "nameZh": null,
-      "nameEn": "Astera Labs Inc.",
+      "nameEn": "Astera Labs, Inc.",
       "sector": "IT",
       "reportDate": "2027-02-09",
-      "session": "post-market",
-      "reportTime": "16:00",
+      "session": "unknown",
+      "reportTime": null,
       "fiscalPeriod": null,
-      "epsEstimate": 1.64,
+      "epsEstimate": 1.24,
       "epsActual": null,
-      "source": "afterns",
-      "fetchedAt": "2026-12-02"
+      "source": "nasdaq",
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "ANET",
@@ -4437,27 +4437,41 @@ export const snapshot = {
       "nameEn": "CVS Health Corporation",
       "sector": "医疗",
       "reportDate": "2027-02-09",
-      "session": "pre-market",
-      "reportTime": "08:00",
+      "session": "unknown",
+      "reportTime": null,
       "fiscalPeriod": null,
-      "epsEstimate": 1.1,
+      "epsEstimate": 1.03,
       "epsActual": null,
-      "source": "afterns",
-      "fetchedAt": "2026-12-02"
+      "source": "nasdaq",
+      "fetchedAt": "2026-12-16"
+    },
+    {
+      "ticker": "DDOG",
+      "nameZh": null,
+      "nameEn": "Datadog, Inc.",
+      "sector": "IT",
+      "reportDate": "2027-02-09",
+      "session": "unknown",
+      "reportTime": null,
+      "fiscalPeriod": null,
+      "epsEstimate": 0.21,
+      "epsActual": null,
+      "source": "nasdaq",
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "DUK",
       "nameZh": null,
-      "nameEn": "Duke Energy Corporation (Holding Company)",
+      "nameEn": "Duke Energy Corporation",
       "sector": "公用事业",
       "reportDate": "2027-02-09",
-      "session": "pre-market",
-      "reportTime": "08:00",
+      "session": "unknown",
+      "reportTime": null,
       "fiscalPeriod": null,
-      "epsEstimate": 1.47,
+      "epsEstimate": 1.42,
       "epsActual": null,
-      "source": "afterns",
-      "fetchedAt": "2026-12-02"
+      "source": "nasdaq",
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "ECL",
@@ -4465,27 +4479,41 @@ export const snapshot = {
       "nameEn": "Ecolab Inc.",
       "sector": "材料",
       "reportDate": "2027-02-09",
-      "session": "pre-market",
-      "reportTime": "08:00",
+      "session": "unknown",
+      "reportTime": null,
       "fiscalPeriod": null,
       "epsEstimate": 2.19,
       "epsActual": null,
-      "source": "afterns",
-      "fetchedAt": "2026-12-02"
+      "source": "nasdaq",
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "GILD",
       "nameZh": null,
-      "nameEn": "Gilead Sciences Inc.",
+      "nameEn": "Gilead Sciences, Inc.",
       "sector": "医疗",
       "reportDate": "2027-02-09",
-      "session": "post-market",
-      "reportTime": "16:00",
+      "session": "unknown",
+      "reportTime": null,
       "fiscalPeriod": null,
-      "epsEstimate": 1.09,
+      "epsEstimate": 1.12,
       "epsActual": null,
-      "source": "afterns",
-      "fetchedAt": "2026-12-02"
+      "source": "nasdaq",
+      "fetchedAt": "2026-12-16"
+    },
+    {
+      "ticker": "HOOD",
+      "nameZh": null,
+      "nameEn": "Robinhood Markets, Inc.",
+      "sector": "金融",
+      "reportDate": "2027-02-09",
+      "session": "unknown",
+      "reportTime": null,
+      "fiscalPeriod": null,
+      "epsEstimate": 0.59,
+      "epsActual": null,
+      "source": "nasdaq",
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "KO",
@@ -4493,27 +4521,27 @@ export const snapshot = {
       "nameEn": "Coca-Cola Company (The)",
       "sector": "必需消费",
       "reportDate": "2027-02-09",
-      "session": "pre-market",
-      "reportTime": "08:00",
+      "session": "unknown",
+      "reportTime": null,
       "fiscalPeriod": null,
       "epsEstimate": 0.6,
       "epsActual": null,
-      "source": "afterns",
-      "fetchedAt": "2026-12-02"
+      "source": "nasdaq",
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "MAR",
       "nameZh": null,
-      "nameEn": "Marriott International Class A",
+      "nameEn": "Marriott International",
       "sector": "可选消费",
       "reportDate": "2027-02-09",
-      "session": "pre-market",
-      "reportTime": "08:00",
+      "session": "unknown",
+      "reportTime": null,
       "fiscalPeriod": null,
-      "epsEstimate": 3.15,
+      "epsEstimate": 3.24,
       "epsActual": null,
-      "source": "afterns",
-      "fetchedAt": "2026-12-02"
+      "source": "nasdaq",
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "MSI",
@@ -4532,16 +4560,30 @@ export const snapshot = {
     {
       "ticker": "NET",
       "nameZh": null,
-      "nameEn": "Cloudflare Inc. Class A",
+      "nameEn": "Cloudflare, Inc.",
       "sector": "IT",
       "reportDate": "2027-02-09",
-      "session": "post-market",
-      "reportTime": "16:00",
+      "session": "unknown",
+      "reportTime": null,
       "fiscalPeriod": null,
-      "epsEstimate": 0.43,
+      "epsEstimate": 0.11,
       "epsActual": null,
-      "source": "afterns",
-      "fetchedAt": "2026-12-02"
+      "source": "nasdaq",
+      "fetchedAt": "2026-12-16"
+    },
+    {
+      "ticker": "OSCR",
+      "nameZh": null,
+      "nameEn": "Oscar Health, Inc.",
+      "sector": "医疗",
+      "reportDate": "2027-02-09",
+      "session": "unknown",
+      "reportTime": null,
+      "fiscalPeriod": null,
+      "epsEstimate": null,
+      "epsActual": null,
+      "source": "nasdaq",
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "SPGI",
@@ -4549,13 +4591,13 @@ export const snapshot = {
       "nameEn": "S&P Global Inc.",
       "sector": "金融",
       "reportDate": "2027-02-09",
-      "session": "pre-market",
-      "reportTime": "08:00",
+      "session": "unknown",
+      "reportTime": null,
       "fiscalPeriod": null,
-      "epsEstimate": 4.01,
+      "epsEstimate": 4.04,
       "epsActual": null,
-      "source": "afterns",
-      "fetchedAt": "2026-12-02"
+      "source": "nasdaq",
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "WELL",
@@ -4563,27 +4605,27 @@ export const snapshot = {
       "nameEn": "Welltower Inc.",
       "sector": "房地产",
       "reportDate": "2027-02-09",
-      "session": "post-market",
-      "reportTime": "16:00",
+      "session": "unknown",
+      "reportTime": null,
       "fiscalPeriod": null,
-      "epsEstimate": 0.67,
+      "epsEstimate": 1.74,
       "epsActual": null,
-      "source": "afterns",
-      "fetchedAt": "2026-12-02"
+      "source": "nasdaq",
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "WMB",
       "nameZh": null,
-      "nameEn": "Williams Companies Inc. (The)",
+      "nameEn": "Williams Companies, Inc. (The)",
       "sector": "公用事业",
       "reportDate": "2027-02-09",
-      "session": "post-market",
-      "reportTime": "16:00",
+      "session": "unknown",
+      "reportTime": null,
       "fiscalPeriod": null,
       "epsEstimate": 0.62,
       "epsActual": null,
-      "source": "afterns",
-      "fetchedAt": "2026-12-02"
+      "source": "nasdaq",
+      "fetchedAt": "2026-12-16"
     },
     {
       "ticker": "ZBRA",
@@ -4651,34 +4693,6 @@ export const snapshot = {
       "reportTime": "08:00",
       "fiscalPeriod": null,
       "epsEstimate": 2.39,
-      "epsActual": null,
-      "source": "afterns",
-      "fetchedAt": "2026-12-02"
-    },
-    {
-      "ticker": "HOOD",
-      "nameZh": null,
-      "nameEn": "Robinhood Markets Inc. Class A",
-      "sector": "金融",
-      "reportDate": "2027-02-10",
-      "session": "post-market",
-      "reportTime": "16:00",
-      "fiscalPeriod": null,
-      "epsEstimate": 0.59,
-      "epsActual": null,
-      "source": "afterns",
-      "fetchedAt": "2026-12-02"
-    },
-    {
-      "ticker": "OSCR",
-      "nameZh": null,
-      "nameEn": "Oscar Health Inc. Class A",
-      "sector": "医疗",
-      "reportDate": "2027-02-10",
-      "session": "pre-market",
-      "reportTime": "08:00",
-      "fiscalPeriod": null,
-      "epsEstimate": -1.1,
       "epsActual": null,
       "source": "afterns",
       "fetchedAt": "2026-12-02"
@@ -4791,20 +4805,6 @@ export const snapshot = {
       "reportTime": "16:00",
       "fiscalPeriod": null,
       "epsEstimate": 4.37,
-      "epsActual": null,
-      "source": "afterns",
-      "fetchedAt": "2026-12-02"
-    },
-    {
-      "ticker": "DDOG",
-      "nameZh": null,
-      "nameEn": "Datadog Inc. Class A",
-      "sector": "IT",
-      "reportDate": "2027-02-11",
-      "session": "pre-market",
-      "reportTime": "08:00",
-      "fiscalPeriod": null,
-      "epsEstimate": 0.69,
       "epsActual": null,
       "source": "afterns",
       "fetchedAt": "2026-12-02"
